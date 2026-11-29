@@ -12,7 +12,7 @@ from sklearn.metrics import mean_squared_error, mean_absolute_error
 # ---------------------------------------------------------
 st.set_page_config(
     page_title="Climate & Financial Time Series Forecasting Pipeline | Sohail Ahmed",
-    page_icon="📈",
+    page_icon=None,
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -64,7 +64,7 @@ df_raw = load_data()
 # Sidebar Navigation & Filters
 # ---------------------------------------------------------
 st.sidebar.image("https://images.unsplash.com/photo-1590055531615-f16d36ffe8ec?w=400&q=80", use_container_width=True)
-st.sidebar.title("📈 Time Series Forecasting")
+st.sidebar.title("Time Series Forecasting")
 st.sidebar.markdown("**Portfolio Project by Sohail Ahmed**")
 st.sidebar.markdown("---")
 
@@ -107,10 +107,10 @@ st.markdown("---")
 # Tabs Structure
 # ---------------------------------------------------------
 tab1, tab2, tab3, tab4 = st.tabs([
-    "📊 Historical Trend & Moving Averages",
-    "🔮 Forward Forecast Engine",
-    "📈 Walk-Forward Evaluation & Errors",
-    "📖 Methodology & Documentation"
+    "Historical Trend & Moving Averages",
+    "Forward Forecast Engine",
+    "Walk-Forward Evaluation & Errors",
+    "Methodology & Documentation"
 ])
 
 # ---------------------------------------------------------
