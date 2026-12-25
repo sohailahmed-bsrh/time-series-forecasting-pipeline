@@ -1,6 +1,9 @@
 __pycache__/
 *.pyc
 .env
-.venv
+.venv/
 venv/
 .DS_Store
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+streamlit_app/exports/
